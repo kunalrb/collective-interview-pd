@@ -1,0 +1,22 @@
+# Ignore Terraform working directory
+.terraform/
+.git/
+
+# Ignore state files and backup
+*.tfstate
+*.tfstate.*
+crash.log
+
+
+# Ignore override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore plan files
+*.plan
+
+# Ignore secrets
+*.tfvars
+*.tfvars.json
